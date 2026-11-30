@@ -1,7 +1,7 @@
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](LICENSE.md)
-[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.inputstream.ffmpegdirect?branchName=Omega)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=30&branchName=Omega)
-[![Build and run tests](https://github.com/xbmc/inputstream.ffmpegdirect/actions/workflows/build.yml/badge.svg?branch=Omega)](https://github.com/xbmc/inputstream.ffmpegdirect/actions/workflows/build.yml)
-[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/inputstream.ffmpegdirect/job/Omega/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Finputstream.ffmpegdirect/branches/)
+[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.inputstream.ffmpegdirect?branchName=Piers)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=30&branchName=Piers)
+[![Build and run tests](https://github.com/xbmc/inputstream.ffmpegdirect/actions/workflows/build.yml/badge.svg?branch=Piers)](https://github.com/xbmc/inputstream.ffmpegdirect/actions/workflows/build.yml)
+[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/inputstream.ffmpegdirect/job/Piers/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Finputstream.ffmpegdirect/branches/)
 
 # inputstream.ffmpegdirect addon for Kodi
 
@@ -21,7 +21,7 @@ Finally, outside of the Ubuntu PPA there is currently no support for AV1. This i
 
 ### Linux
 
-1. `git clone --branch master https://github.com/xbmc/xbmc.git`
+1. `git clone --branch Piers https://github.com/xbmc/xbmc.git`
 2. `git clone https://github.com/xbmc/inputstream.ffmpegdirect.git`
 3. `cd inputstream.ffmpegdirect && mkdir build && cd build`
 4. `cmake -DADDONS_TO_BUILD=inputstream.ffmpegdirect -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../../xbmc/build/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons`
