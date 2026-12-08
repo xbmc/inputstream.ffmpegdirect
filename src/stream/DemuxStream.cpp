@@ -111,10 +111,10 @@ bool DemuxStreamVideoFFmpeg::GetInformation(kodi::addon::InputstreamInfo& info)
   info.SetBitsPerSample(0);
   info.SetBlockAlign(0);
 
-  info.SetColorSpace(INPUTSTREAM_COLORSPACE_UNSPECIFIED);
-  info.SetColorRange(INPUTSTREAM_COLORRANGE_UNKNOWN);
-  info.SetColorPrimaries(INPUTSTREAM_COLORPRIMARY_UNSPECIFIED);
-  info.SetColorTransferCharacteristic(INPUTSTREAM_COLORTRC_UNSPECIFIED);
+  info.SetColorSpace(static_cast<INPUTSTREAM_COLORSPACE>(colorSpace));
+  info.SetColorRange(static_cast<INPUTSTREAM_COLORRANGE>(colorRange));
+  info.SetColorPrimaries(static_cast<INPUTSTREAM_COLORPRIMARIES>(colorPrimaries));
+  info.SetColorTransferCharacteristic(static_cast<INPUTSTREAM_COLORTRC>(colorTransferCharacteristic));
 
   if (masteringMetaData)
   {
