@@ -102,6 +102,13 @@ void TimeshiftBuffer::AddPacket(DEMUX_PACKET* packet)
 {
   std::lock_guard<std::mutex> lock(m_mutex);
 
+  if (packet->pts != STREAM_NOPTS_VALUE)
+  {
+    const int64_t packetMilliseconds = static_cast<int64_t>(packet->pts / STREAM_TIME_BASE * 1000);
+    if (packetMilliseconds > m_lastPacketMilliseconds)
+      m_lastPacketMilliseconds = packetMilliseconds;
+  }
+
   // Useful for debugging the initial set of packets in a stream
   if (m_readingInitialPackets)
   {
@@ -204,6 +211,9 @@ DEMUX_PACKET* TimeshiftBuffer::ReadPacket()
       std::shared_ptr<TimeshiftSegment> m_previousReadSegment = m_readSegment;
 
       m_readSegment = m_readSegment->GetNextSegment();
+      // The write segment is incomplete on disk, so it can only be read from memory
+      if (!m_readSegment && m_previousReadSegment->GetSegmentId() + 1 == m_writeSegment->GetSegmentId())
+        m_readSegment = m_writeSegment;
       if (!m_readSegment) // We need to load the next read segment from disk as it doesn't exist in memory
       {
         m_readSegment = std::make_shared<TimeshiftSegment>(m_demuxPacketManager, m_streamId, m_previousReadSegment->GetSegmentId() + 1, m_timeshiftBufferPath);

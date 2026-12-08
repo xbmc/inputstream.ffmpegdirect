@@ -1,3 +1,8 @@
+v23.0.1
+- Fixed finite sources never ending in timeshift stream mode, enabled per stream with the new terminal_eof property
+- Fixed is_realtime_stream being ignored in timeshift stream mode
+- Fixed seeking to the start of a timeshift segment skipping the first packets
+
 23.0.0
 - Initial Kodi v23 Q release
 
