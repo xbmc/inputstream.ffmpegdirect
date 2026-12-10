@@ -1,3 +1,8 @@
+v22.2.12
+- Fixed finite sources never ending in timeshift stream mode, enabled per stream with the new terminal_eof property
+- Fixed is_realtime_stream being ignored in timeshift stream mode
+- Fixed seeking to the start of a timeshift segment skipping the first packets
+
 v22.2.9
 - Made FFmpeg wait for vendored bzip2 and removed bzip2's unused zlib prerequisite
 
