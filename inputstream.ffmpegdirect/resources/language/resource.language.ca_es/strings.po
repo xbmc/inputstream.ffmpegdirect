@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2026-01-19 00:54+0000\n"
+"PO-Revision-Date: 2026-12-12 12:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-videoplayer-inputstream/inputstream-ffmpegdirect/ca_es/>\n"
 "Language: ca_es\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "InputStream Client for FFmpeg streams (libavformat)"
@@ -136,7 +136,7 @@ msgstr "Per als fluxos de recuperació, el flux d’informes no és en temps rea
 #. help: Advanced - disableStrictHLSfileExtensionCheck
 msgctxt "#30047"
 msgid "Disable strict HLS file extension check"
-msgstr ""
+msgstr "Inhabilita la comprovació estricta de l'extensió dels fitxers HLS"
 
 # empty strings from id 30047 to 30599
 #. ############
@@ -235,4 +235,4 @@ msgstr "Per a certs fluxos de recuperació, com ara els HLS informant que una tr
 #. help: Advanced - disableStrictHLSfileExtensionCheck
 msgctxt "#30646"
 msgid "Allows playing HLS streams without file extension or with unsupported file extension. This lowers the security requirements in ffmpeg."
-msgstr ""
+msgstr "Permet reproduir transmissions HLS sense extensió de fitxer o amb una extensió no admesa. Això redueix els requisits de seguretat a ffmpeg."
